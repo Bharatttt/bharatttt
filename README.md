@@ -70,6 +70,12 @@ Benchmarked 15 ML/DL models across 16 SMS datasets (MLP: 91.42% average accuracy
 - Cyber Security Essentials, ExcelR EdTech
 - NVIDIA RTD Bootcamp (GenAI, LLMs), DSU
 
+## Contribution Game
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Bharatttt/Bharatttt/output/pacman-contribution-graph-dark.svg" alt="Pac-Man contribution game" />
+</p>
+
 ## Connect
 
 <p>
@@ -82,6 +88,17 @@ Benchmarked 15 ML/DL models across 16 SMS datasets (MLP: 91.42% average accuracy
   <a href="mailto:bharatmeharwade085@gmail.com">
     <img src="https://img.shields.io/badge/Email-7dd3fc?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
+</p>
+<p align="center">
+  ⭐️ <strong>From Bharat Meharwade</strong>
+</p>
+
+<p align="center">
+  🚀 <em>"Code is like humor. When you have to explain it, it's bad."</em> — Cory House
+</p>
+
+<p align="center">
+  Let's build something amazing together! 🚀
 </p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:ef4444,100:991b1b&height=120&section=footer" />
