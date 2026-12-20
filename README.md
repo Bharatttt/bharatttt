@@ -1,82 +1,74 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:ef4444,100:991b1b&height=220&section=header&text=Bharat%20Meharwade&fontSize=48&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=B.Tech%20Cyber%20Security%20Student%20%7C%20AI%2FML%20Builder&descAlignY=58&descSize=20" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:ef4444,100:991b1b&height=220&section=header&text=Bharat%20Meharwade&fontSize=48&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=B.Tech%20Cyber%20Security%20Student%20%7C%20Aspiring%20IAM%20Engineer&descAlignY=58&descSize=20" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=7DD3FC&center=true&vCenter=true&width=720&lines=Building+AI-powered+cybersecurity+systems;Engineering+LLM+agents+and+RAG+pipelines;Exploring+network+automation+and+distributed+systems" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=7DD3FC&center=true&vCenter=true&width=720&lines=Automating+identity+lifecycle+(Joiner-Mover-Leaver);Building+RBAC+and+least-privilege+access+controls;Safe%2C+auditable+automation+with+Python" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Open%20to-Internships-7dd3fc?style=for-the-badge&labelColor=0f172a" alt="Open to internships" />
+  <img src="https://img.shields.io/badge/Open%20to-IAM%20Internships-7dd3fc?style=for-the-badge&labelColor=0f172a" alt="Open to IAM internships" />
 </p>
 
 ## Who I Am
 
+Cyber Security undergraduate at Dayananda Sagar University, Bangalore (graduating 2027), focused on Identity and Access Management. I build Python automation modelled on identity governance tools such as SailPoint, with an emphasis on least privilege and safe, auditable changes.
+
 ```ts
 const bharat = {
   title: "B.Tech Cyber Security Student",
-  stack: ["Python", "C", "JavaScript", "HTML", "CSS", "FastAPI", "Docker", "Neo4j"],
-  launchedProjects: [
-    "Hybrid Transformer-CNN Explainable AI for Cyber Threat Intelligence",
-    "AI Network Trouble Ticket Agent",
-    "Distributed File System with Replication"
-  ],
+  focus: ["Identity Lifecycle (JML)", "RBAC", "Least Privilege", "Access Reconciliation"],
+  stack: ["Python", "SQL", "C", "FastAPI", "REST APIs", "Docker", "Git", "Linux"],
   certifications: [
-    "NVIDIA-Certified Associate: Generative AI LLMs (NCA-GENL)",
+    "SailPoint Identity Security Leader Credential",
+    "Cybersecurity Analyst Job Simulation (IAM) - TCS, Forage",
     "AWS Academy Graduate: Cloud Security Foundations"
   ],
-  status: "Building practical AI and cybersecurity systems",
-  openTo: "Cybersecurity, AI/ML, and network-automation internships"
+  status: "Building practical IAM and cybersecurity systems",
+  openTo: "IAM and cybersecurity internships"
 };
 ```
 
-## Featured Projects
-
-### Hybrid Transformer-CNN Explainable AI
-
-A group project focused on intrusion detection through a hybrid Transformer-CNN model. It combines SHAP-based explainability, adversarial robustness, and real-time inference for transparent cyber-threat analysis.
-
-### AI Network Trouble Ticket Agent
-
-A full-stack agentic NOC assistant that correlates live alarms, network topology, historical ticket resolutions, and SOPs to recommend resolution steps with human-in-the-loop approval.
+## Featured Project
 
 ### Identity Lifecycle Automation (Joiner-Mover-Leaver)
 
-Python IAM engine automating joiner/mover/leaver lifecycle via mock AD, reconciling group memberships against RBAC policy with safe DRY_RUN/APPLY_MOCK modes, audit logging, and rollback support.
+[GitHub repo](https://github.com/Bharatttt/Identity-lifecycle-automation)
 
-### Distributed File System with Replication
+An IGA-style lifecycle engine in Python. It treats HR data as the authoritative source and classifies each identity as joiner, mover, leaver, leave-of-absence or returner, then maps department and role to Active Directory groups through an RBAC policy.
 
-A Python distributed file system using chunk-based replication across storage nodes, metadata tracking, automatic chunking and reassembly, and socket-based inter-node communication for fault-tolerant storage.
+- **Access reconciliation:** compares desired access with the actual directory state, using a managed-group registry so only policy-owned groups are added or removed.
+- **Account correlation:** matches accounts by employee ID and reports orphan accounts.
+- **Lifecycle handling:** suspend on leave (sign-in disabled, access kept), disable on termination, safe idempotent re-runs.
+- **Safe operations:** dry-run and apply modes, timestamped backups with automatic rollback, a JSONL audit trail, and 13 unit tests.
 
-## Tech Stack
+## Other Projects
 
-### Languages
+### Hybrid Transformer-CNN Explainable AI for Cyber Threat Intelligence
+
+A hybrid CNN-Transformer network intrusion classifier reaching 96.4% accuracy on 2.2M+ traffic samples. FGSM adversarial training raised accuracy on perturbed samples from 65% to 88%, and SHAP provides explainable threat classification.
+
+### SMS Spam / Ham Classifier
+
+Benchmarked 15 ML/DL models across 16 SMS datasets (MLP: 91.42% average accuracy) and shipped a FastAPI prototype with a browser demo.
+
+## Skills
+
+**Identity and Access Management:** identity lifecycle (JML), provisioning and deprovisioning, RBAC, least privilege, access reconciliation, account correlation, orphan account detection, audit logging, Active Directory (users, groups)
+
+**Programming and tools:** Python (primary), SQL, C, REST APIs, JSON/HTTP, FastAPI, unittest, Git, GitHub, Docker
+
+**Security and platforms:** network security fundamentals, intrusion detection, Nmap, Burp Suite, Metasploit, Linux, AWS cloud security fundamentals
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,c,js,html,css&theme=dark" alt="Python, C, JavaScript, HTML, CSS" />
+  <img src="https://skillicons.dev/icons?i=python,c,fastapi,docker,linux,git,aws&theme=dark" alt="Python, C, FastAPI, Docker, Linux, Git, AWS" />
 </p>
 
-### Backend & Infrastructure
+## Certifications and Training
 
-<p>
-  <img src="https://skillicons.dev/icons?i=fastapi,docker,linux&theme=dark" alt="FastAPI, Docker, Linux" />
-</p>
-
-### AI & Data
-
-<p>
-  <img src="https://skillicons.dev/icons?i=opencv&theme=dark" alt="OpenCV" />
-</p>
-
-### Dev Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git&theme=dark" alt="Git" />
-</p>
-
-## Contribution Game
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Bharatttt/Bharatttt/output/pacman-contribution-graph-dark.svg" alt="Pac-Man contribution game" />
-</p>
+- SailPoint Identity Security Leader Credential, SailPoint Identity University (Dec 2026)
+- Cybersecurity Analyst Job Simulation (IAM), Tata Consultancy Services via Forage (Dec 2026)
+- AWS Academy Graduate: Cloud Security Foundations
+- Cyber Security Essentials, ExcelR EdTech
+- NVIDIA RTD Bootcamp (GenAI, LLMs), DSU
 
 ## Connect
 
@@ -90,17 +82,6 @@ A Python distributed file system using chunk-based replication across storage no
   <a href="mailto:bharatmeharwade085@gmail.com">
     <img src="https://img.shields.io/badge/Email-7dd3fc?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-</p>
-<p align="center">
-  ⭐️ <strong>From Bharat Meharwade</strong>
-</p>
-
-<p align="center">
-  🚀 <em>"Code is like humor. When you have to explain it, it's bad."</em> — Cory House
-</p>
-
-<p align="center">
-  Let's build something amazing together! 🚀
 </p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:ef4444,100:991b1b&height=120&section=footer" />
